@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>لوحة التحكم — الفيراستي</title>
+  <link rel="icon" type="image/png" href="../assets/virasty-logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="../styles.css" />
+  <link rel="stylesheet" href="admin.css" />
+</head>
+<body>
+
+  <!-- Preloader -->
+  <div id="zomia-preloader" class="zomia-preloader" aria-label="جاري التحميل">
+    <div class="zomia-loader-emblem">
+      <span class="zomia-loader-ring-outer" aria-hidden="true"></span>
+      <span class="zomia-loader-ring" aria-hidden="true"></span>
+      <div class="zomia-loader-logo">
+        <img src="../assets/virasty-logo.png" alt="شعار فيراستي" />
+      </div>
+    </div>
+    <span class="zomia-loader-text">لوحة تحكم الفيراستي</span>
+    <div class="zomia-loader-bar" aria-hidden="true"></div>
+  </div>
+
+  <div class="admin-shell">
+    <!-- Sidebar -->
+    <aside class="admin-sidebar">
+      <div>
+        <div class="admin-sidebar-brand">
+          <img src="../assets/virasty-logo.png" alt="شعار فيراستي" />
+          <div>
+            <strong>الفيراستي</strong>
+            <span>لوحة التحكم الديناميكية</span>
+          </div>
+        </div>
+
+        <ul class="admin-nav-list">
+          <li>
+            <button type="button" class="admin-nav-item active" data-tab="overview">
+              <i class="fa-solid fa-chart-line"></i>
+              <span>نظرة عامة</span>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="admin-nav-item" data-tab="links">
+              <i class="fa-solid fa-download"></i>
+              <span>روابط التنزيل</span>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="admin-nav-item" data-tab="screenshots">
+              <i class="fa-solid fa-images"></i>
+              <span>سلايدر التطبيق</span>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="admin-nav-item" data-tab="translations">
+              <i class="fa-solid fa-language"></i>
+              <span>اللغات والترجمات</span>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="admin-nav-item" data-tab="settings">
+              <i class="fa-solid fa-sliders"></i>
+              <span>إعدادات الموقع</span>
+            </button>
+          </li>
+        </ul>
+      </div>
+
+      <div class="admin-sidebar-footer">
+        <a href="../index.html" target="_blank" class="admin-nav-item">
+          <i class="fa-solid fa-arrow-up-right-from-square"></i>
+          <span>معاينة الموقع</span>
+        </a>
+        <button type="button" id="logout-btn" class="admin-nav-item" style="color:#fca5a5;">
+          <i class="fa-solid fa-right-from-bracket"></i>
+          <span>تسجيل الخروج</span>
+        </button>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="admin-main">
+      <div class="admin-topbar">
+        <h2 id="topbar-title">نظرة عامة والإحصائيات</h2>
+        <div class="admin-topbar-actions">
+          <span id="admin-user-name" class="admin-pill active">
+            <i class="fa-solid fa-shield-halved"></i> مدير النظام
+          </span>
+        </div>
+      </div>
+
+      <!-- Tab 1: Overview -->
+      <section id="tab-overview" class="admin-tab-section is-visible">
+        <div class="admin-stats-grid">
+          <div class="admin-stat-card">
+            <div class="admin-stat-icon"><i class="fa-solid fa-computer-mouse"></i></div>
+            <div>
+              <div class="admin-stat-value" id="stat-clicks">0</div>
+              <div class="admin-stat-label">إجمالي نقرات التحميل</div>
+            </div>
+          </div>
+          <div class="admin-stat-card">
+            <div class="admin-stat-icon"><i class="fa-solid fa-link"></i></div>
+            <div>
+              <div class="admin-stat-value" id="stat-links">0</div>
+              <div class="admin-stat-label">الروابط النشطة</div>
+            </div>
+          </div>
+          <div class="admin-stat-card">
+            <div class="admin-stat-icon"><i class="fa-solid fa-mobile-screen"></i></div>
+            <div>
+              <div class="admin-stat-value" id="stat-shots">0</div>
+              <div class="admin-stat-label">شاشات السلايدر</div>
+            </div>
+          </div>
+          <div class="admin-stat-card">
+            <div class="admin-stat-icon"><i class="fa-solid fa-language"></i></div>
+            <div>
+              <div class="admin-stat-value" id="stat-trans">0</div>
+              <div class="admin-stat-label">نصوص مترجمة (3 لغات)</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="admin-panel">
+          <div class="admin-panel-head">
+            <h3>أكثر روابط التحميل تفاعلاً</h3>
+          </div>
+          <div class="admin-table-wrap">
+            <table class="admin-table">
+              <thead>
+                <tr>
+                  <th>المنصة</th>
+                  <th>المتجر / الرابط</th>
+                  <th>الشارة</th>
+                  <th>الحالة</th>
+                  <th>النقرات</th>
+                </tr>
+              </thead>
+              <tbody id="top-links-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- Tab 2: Download Links -->
+      <section id="tab-links" class="admin-tab-section">
+        <div class="admin-panel">
+          <div class="admin-panel-head">
+            <h3>إضافة رابط تنزيل جديد</h3>
+          </div>
+          <form id="add-link-form" class="admin-form-grid">
+            <div class="admin-field">
+              <label for="new-link-card">البطاقة / المنصة</label>
+              <select id="new-link-card" class="admin-select" required></select>
+            </div>
+            <div class="admin-field">
+              <label for="new-link-name">اسم المتجر أو مفتاح الترجمة</label>
+              <input type="text" id="new-link-name" class="admin-input" placeholder="مثال: CafeBazaar أو dl_direct" required />
+            </div>
+            <div class="admin-field">
+              <label for="new-link-url">رابط التحميل</label>
+              <input type="url" id="new-link-url" class="admin-input" placeholder="https://..." required />
+            </div>
+            <div class="admin-field">
+              <label for="new-link-badge">الشارة (Badge)</label>
+              <input type="text" id="new-link-badge" class="admin-input" placeholder="APK أو PWA" required />
+            </div>
+            <div class="admin-field">
+              <label for="new-link-icon">أيقونة Font Awesome</label>
+              <input type="text" id="new-link-icon" class="admin-input" value="fa-solid fa-download" />
+            </div>
+            <div class="admin-field">
+              <label for="new-link-style">نمط الزر</label>
+              <select id="new-link-style" class="admin-select">
+                <option value="default">افتراضي</option>
+                <option value="primary-dl">أخضر (تنزيل مباشر)</option>
+                <option value="zomia-primary-dl">أزرق متدرج (رئيسي)</option>
+              </select>
+            </div>
+            <div>
+              <button type="submit" class="admin-btn-primary">
+                <i class="fa-solid fa-plus"></i> إضافة الرابط
+              </button>
+            </div>
+          </form>
+        </div>
+
+        <div class="admin-panel">
+          <div class="admin-panel-head">
+            <h3>جميع روابط التحميل الحالية</h3>
+          </div>
+          <div class="admin-table-wrap">
+            <table class="admin-table">
+              <thead>
+                <tr>
+                  <th>المنصة</th>
+                  <th>الاسم</th>
+                  <th>الرابط</th>
+                  <th>الشارة</th>
+                  <th>الحالة</th>
+                  <th>إجراءات</th>
+                </tr>
+              </thead>
+              <tbody id="all-links-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- Tab 3: Screenshots Slider -->
+      <section id="tab-screenshots" class="admin-tab-section">
+        <div class="admin-panel">
+          <div class="admin-panel-head">
+            <h3>إضافة شريحة جديدة للسلايدر</h3>
+          </div>
+          <form id="add-shot-form" class="admin-form-grid">
+            <div class="admin-field">
+              <label for="shot-title-key">عنوان الشريحة (أو مفتاح الترجمة)</label>
+              <input type="text" id="shot-title-key" class="admin-input" placeholder="مثال: البث المباشر أو shot1_cap_title" required />
+            </div>
+            <div class="admin-field">
+              <label for="shot-desc-key">وصف الشريحة (أو مفتاح الترجمة)</label>
+              <input type="text" id="shot-desc-key" class="admin-input" placeholder="مثال: استكشف البث المباشر أو shot1_cap_desc" required />
+            </div>
+            <div class="admin-field">
+              <label for="shot-type">نوع الشاشة</label>
+              <select id="shot-type" class="admin-select">
+                <option value="feed">الخط الزمني (Feed)</option>
+                <option value="trends">الترندات (Trends)</option>
+                <option value="profile">الملف الشخصي (Profile)</option>
+                <option value="messages">الرسائل (Messages)</option>
+                <option value="notifications">الإشعارات (Notifications)</option>
+                <option value="custom">صورة مرفوعة</option>
+              </select>
+            </div>
+            <div class="admin-field">
+              <label for="shot-image-file">رفع صورة شاشة (اختياري)</label>
+              <input type="file" id="shot-image-file" class="admin-input" accept="image/*" />
+            </div>
+            <div>
+              <button type="submit" class="admin-btn-primary">
+                <i class="fa-solid fa-plus"></i> إضافة للسلايدر
+              </button>
+            </div>
+          </form>
+        </div>
+
+        <div class="admin-panel">
+          <div class="admin-panel-head">
+            <h3>شاشات السلايدر المسجلة</h3>
+          </div>
+          <div class="admin-table-wrap">
+            <table class="admin-table">
+              <thead>
+                <tr>
+                  <th>#</th>
+                  <th>النوع</th>
+                  <th>مفتاح العنوان</th>
+                  <th>الترتيب</th>
+                  <th>الحالة</th>
+                  <th>إجراءات</th>
+                </tr>
+              </thead>
+              <tbody id="shots-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- Tab 4: Translations -->
+      <section id="tab-translations" class="admin-tab-section">
+        <div class="admin-panel">
+          <div class="admin-panel-head">
+            <h3>محرر النصوص والترجمات (عربي / فارسی / English)</h3>
+            <input type="search" id="trans-search" class="admin-input" style="max-width:280px;" placeholder="ابحث بالمفتاح أو النص..." />
+          </div>
+          <div class="admin-table-wrap">
+            <table class="admin-table">
+              <thead>
+                <tr>
+                  <th>المفتاح</th>
+                  <th>العربية (AR)</th>
+                  <th>الفارسية (FA)</th>
+                  <th>الإنجليزية (EN)</th>
+                  <th>حفظ</th>
+                </tr>
+              </thead>
+              <tbody id="trans-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- Tab 5: Settings -->
+      <section id="tab-settings" class="admin-tab-section">
+        <div class="admin-panel">
+          <div class="admin-panel-head">
+            <h3>إعدادات الهوية والشعار</h3>
+          </div>
+          <form id="settings-form" class="admin-form-grid">
+            <div class="admin-field">
+              <label for="set-virasty-url">رابط منصة فيراستي</label>
+              <input type="url" id="set-virasty-url" class="admin-input" required />
+            </div>
+            <div class="admin-field">
+              <label for="set-logo-path">مسار الشعار الرئيسي</label>
+              <input type="text" id="set-logo-path" class="admin-input" required />
+            </div>
+            <div class="admin-field">
+              <label for="set-next-logo">مسار شعار Virasty Next</label>
+              <input type="text" id="set-next-logo" class="admin-input" required />
+            </div>
+            <div class="admin-field">
+              <label for="set-favicon">مسار Favicon</label>
+              <input type="text" id="set-favicon" class="admin-input" required />
+            </div>
+            <div class="admin-field">
+              <label for="set-logo-upload">رفع شعار جديد (اختياري)</label>
+              <input type="file" id="set-logo-upload" class="admin-input" accept="image/*" />
+            </div>
+            <div class="admin-field" style="display:flex; align-items:center; gap:10px; padding-top:26px;">
+              <input type="checkbox" id="set-preloader" style="width:18px; height:18px;" />
+              <label for="set-preloader" style="margin:0;">تفعيل شاشة اللودنج بالشعار</label>
+            </div>
+            <div>
+              <button type="submit" class="admin-btn-primary">
+                <i class="fa-solid fa-floppy-disk"></i> حفظ الإعدادات
+              </button>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <div id="admin-toast" class="admin-toast"></div>
+
+  <script src="admin.js"></script>
+</body>
+</html>

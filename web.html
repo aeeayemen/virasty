@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>نزّل فیراستي — الويب وسطح المكتب</title>
+  <link rel="icon" type="image/png" href="assets/virasty-logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="web">
+
+  <!-- Virasty Logo Preloader -->
+  <div id="zomia-preloader" class="zomia-preloader" aria-label="جاري التحميل">
+    <div class="zomia-loader-emblem">
+      <span class="zomia-loader-ring-outer" aria-hidden="true"></span>
+      <span class="zomia-loader-ring" aria-hidden="true"></span>
+      <div class="zomia-loader-logo">
+        <img src="assets/virasty-logo.png" alt="شعار فيراستي" />
+      </div>
+    </div>
+    <span class="zomia-loader-text" data-i18n="brand_name">الفيراستي</span>
+    <div class="zomia-loader-bar" aria-hidden="true"></div>
+  </div>
+
+  <!-- Zomia Sticky Header -->
+  <header class="zomia-header">
+    <div class="container">
+      <nav class="zomia-nav">
+        <a href="index.html" class="zomia-brand">
+          <span class="zomia-brand-icon" aria-hidden="true">
+            <img src="assets/virasty-logo.png" alt="" />
+          </span>
+          <span data-i18n="brand_name">الفيراستي</span>
+        </a>
+
+        <ul class="zomia-menu">
+          <li><a href="index.html#download" data-i18n="nav_android">أندرويد</a></li>
+          <li><a href="ios.html#download" data-i18n="nav_ios">iOS</a></li>
+          <li><a href="web.html#download" class="active" data-i18n="nav_web">الويب وسطح المكتب</a></li>
+        </ul>
+
+        <a href="https://virasty.com" target="_blank" rel="noopener noreferrer" class="zomia-nav-cta" data-i18n="nav_cta">
+          فتح فيراستي
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Section 1: Hero / Main -->
+  <main class="zomia-hero">
+    <div class="container">
+      <div class="zomia-hero-grid">
+        <div>
+          <div class="zomia-hero-badge">
+            <span class="zomia-hero-badge-dot"></span>
+            <span data-i18n="hero_badge_web">نسخة الويب وسطح المكتب</span>
+          </div>
+          <h1 class="zomia-hero-title" data-i18n-html="hero_title_web_html">
+            استخدم <a href="https://virasty.com" target="_blank" rel="noopener noreferrer">الفيراستي</a> من أي متصفح
+          </h1>
+          <p class="zomia-hero-desc" data-i18n-html="hero_desc_html">
+            <a href="https://virasty.com" target="_blank" rel="noopener noreferrer">الفيراستي</a> عبارة عن شبكة اجتماعية ذات إمكانيات متنوعة لنشر المحتوى و<b>التلخيص التفاعلي</b> (المدونات الصغيرة).
+            منصة لنشر محتوى قصير وجذاب وفعال يهدف إلى <b>التواصل المباشر</b> مع الأشخاص والمشاهير والمسؤولين والمنظمات والعلامات التجارية مع بعضهم البعض.
+          </p>
+          <div class="zomia-hero-actions">
+            <a href="#download" class="btn-zomia-white">
+              <i class="fa-solid fa-globe"></i>
+              <span data-i18n="hero_cta_web">التثبيت والوصول</span>
+            </a>
+            <a href="#screenshots" class="btn-zomia-outline">
+              <i class="fa-solid fa-images"></i>
+              <span data-i18n="btn_explore_app">استعراض التطبيق</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="zomia-hero-visual">
+          <div class="zomia-phone-frame">
+            <div class="zomia-phone-notch"></div>
+            <div class="zomia-phone-screen">
+              <div>
+                <div class="shot-statusbar">
+                  <span>9:41</span>
+                  <span class="shot-statusbar-icons">
+                    <i class="fa-solid fa-signal"></i>
+                    <i class="fa-solid fa-wifi"></i>
+                    <i class="fa-solid fa-battery-full"></i>
+                  </span>
+                </div>
+
+                <div class="phone-app-header">
+                  <div class="phone-app-logo">
+                    <span class="phone-app-logo-badge">
+                      <img src="assets/virasty-logo.png" alt="فیراستي" />
+                    </span>
+                    <span data-i18n="brand_short">فیراستي</span>
+                  </div>
+                  <span class="phone-pill">Web &amp; PWA</span>
+                </div>
+
+                <div class="phone-feed-card">
+                  <div class="phone-feed-meta">
+                    <div class="phone-avatar">W</div>
+                    <span class="phone-feed-author" data-i18n="phone_card1_author_web">نسخة الويب</span>
+                    <i class="fa-solid fa-circle-check shot-verified"></i>
+                  </div>
+                  <p class="phone-feed-text" data-i18n="phone_card1_text_web">
+                    تصفح فوري من الحاسوب أو أي متصفح حديث بدون الحاجة لتحميل ملفات إضافية.
+                  </p>
+                  <div class="shot-media-preview">
+                    <span data-i18n="phone_media_web">وصول مباشر من جميع المتصفحات</span>
+                  </div>
+                  <div class="shot-stats">
+                    <span><i class="fa-regular fa-heart"></i> 1.9K</span>
+                    <span><i class="fa-solid fa-retweet"></i> 410</span>
+                    <span><i class="fa-regular fa-comment"></i> 132</span>
+                  </div>
+                </div>
+
+                <div class="phone-feed-card">
+                  <div class="phone-feed-meta">
+                    <div class="phone-avatar">D</div>
+                    <span class="phone-feed-author" data-i18n="phone_card2_author_web">التثبيت المباشر</span>
+                    <i class="fa-solid fa-desktop shot-verified"></i>
+                  </div>
+                  <p class="phone-feed-text" data-i18n="phone_card2_text_web">
+                    ثبّت تطبيق الويب على سطح المكتب لتجربة سريعة ومستقلة.
+                  </p>
+                </div>
+              </div>
+
+              <div>
+                <a href="#download" class="phone-download-pill">
+                  <i class="fa-solid fa-globe"></i>
+                  <span data-i18n="phone_cta_web">افتح أو ثبّت الآن</span>
+                </a>
+                <div class="shot-home-indicator"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="zomia-hero-wave" aria-hidden="true">
+      <svg viewBox="0 0 1440 80" preserveAspectRatio="none">
+        <path fill="#F5F8FC" d="M0,48L80,53.3C160,59,320,69,480,64C640,59,800,37,960,32C1120,27,1280,37,1360,42.7L1440,48L1440,80L1360,80C1280,80,1120,80,960,80C800,80,640,80,480,80C320,80,160,80,80,80L0,80Z"></path>
+      </svg>
+    </div>
+  </main>
+
+  <!-- Section 2: Platform Selector & Download Links -->
+  <section id="download" class="zomia-download-section">
+    <div class="container">
+      <div class="zomia-section-header">
+        <span class="zomia-section-subtitle" data-i18n="dl_subtitle">التنزيل حسب المنصة</span>
+        <h2 class="zomia-section-title" data-i18n="dl_title_web">الويب وسطح المكتب</h2>
+        <p class="zomia-section-caption" data-i18n="dl_caption_web">افتح نسخة الويب مباشرة أو قم بالتثبيت السريع على جهازك</p>
+      </div>
+
+      <!-- Platform Pages Switcher (3 Pages) -->
+      <div class="zomia-platform-tabs">
+        <a href="index.html#download" class="zomia-tab-btn">
+          <i class="fa-brands fa-android"></i>
+          <span data-i18n="nav_android">أندرويد</span>
+        </a>
+        <a href="ios.html#download" class="zomia-tab-btn">
+          <i class="fa-brands fa-apple"></i>
+          <span data-i18n="nav_ios">iOS</span>
+        </a>
+        <a href="web.html#download" class="zomia-tab-btn active">
+          <i class="fa-solid fa-globe"></i>
+          <span data-i18n="nav_web">الويب وسطح المكتب</span>
+        </a>
+      </div>
+
+      <!-- Web & Desktop Card (Exact Virasty Web Data) -->
+      <div class="zomia-cards-grid single-col">
+        <div class="zomia-card">
+          <div class="zomia-card-head">
+            <div class="zomia-card-app-icon">
+              <img src="assets/virasty-logo.png" alt="فیراستي ويب" />
+            </div>
+            <div>
+              <h3 class="zomia-card-title" data-i18n="card_web_title">فیراستي — الويب وسطح المكتب</h3>
+              <p class="zomia-card-meta" data-i18n="card_web_meta">وصول فوري عبر المتصفح أو تطبيق PWA</p>
+            </div>
+          </div>
+
+          <div class="zomia-download-list">
+            <a href="https://virasty.com/pwa" target="_blank" rel="noopener noreferrer" class="zomia-dl-btn zomia-primary-dl">
+              <span class="zomia-dl-left">
+                <i class="fa-solid fa-download"></i>
+                <span data-i18n="dl_direct_install">التثبيت المباشر</span>
+              </span>
+              <span class="zomia-dl-badge">PWA</span>
+            </a>
+
+            <a href="https://virasty.com" target="_blank" rel="noopener noreferrer" class="zomia-dl-btn">
+              <span class="zomia-dl-left">
+                <i class="fa-solid fa-globe"></i>
+                <span data-i18n="dl_web_version">نسخة الويب</span>
+              </span>
+              <span class="zomia-dl-badge">virasty.com</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 2.5: App Screenshots Slider (Zomia Carousel) -->
+  <section id="screenshots" class="zomia-screenshots-section">
+    <div class="container">
+      <div class="zomia-section-header">
+        <span class="zomia-section-subtitle" data-i18n="shots_subtitle">لقطات من داخل التطبيق</span>
+        <h2 class="zomia-section-title" data-i18n="shots_title">استعراض واجهة فيراستي</h2>
+        <p class="zomia-section-caption" data-i18n="shots_caption">تصفح أبرز شاشات التطبيق وتجربة الاستخدام العصرية بتمرير سلس</p>
+      </div>
+
+      <div class="zomia-slider-wrapper">
+        <div class="zomia-slider-viewport">
+          <div class="zomia-slider-track">
+            <!-- Slide 1: Home Feed -->
+            <div class="zomia-shot-slide">
+              <div class="zomia-shot-phone">
+                <div class="zomia-shot-notch"></div>
+                <div class="zomia-shot-screen">
+                  <div>
+                    <div class="shot-statusbar">
+                      <span>9:41</span>
+                      <span class="shot-statusbar-icons">
+                        <i class="fa-solid fa-signal"></i>
+                        <i class="fa-solid fa-wifi"></i>
+                        <i class="fa-solid fa-battery-full"></i>
+                      </span>
+                    </div>
+                    <div class="shot-topbar">
+                      <div class="shot-topbar-brand">
+                        <img src="assets/virasty-logo.png" alt="فیراستي" />
+                        <span data-i18n="brand_short">فیراستي</span>
+                      </div>
+                      <div class="shot-topbar-actions">
+                        <i class="fa-regular fa-bell"></i>
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                      </div>
+                    </div>
+                    <div class="shot-post-box">
+                      <div class="shot-post-head">
+                        <div class="shot-avatar">ف</div>
+                        <span class="shot-author" data-i18n="shot1_author">فيراستي الرسمي</span>
+                        <i class="fa-solid fa-circle-check shot-verified"></i>
+                      </div>
+                      <p class="shot-text" data-i18n="shot1_text1">أهلاً بكم في التحديث الجديد لتطبيق فيراستي — سرعة أعلى وتجربة تصفح أفضل.</p>
+                      <div class="shot-media-preview">
+                        <span data-i18n="shot1_media">إطلاق الإصدار الحديث 2026</span>
+                      </div>
+                      <div class="shot-stats">
+                        <span><i class="fa-regular fa-heart"></i> 2.4K</span>
+                        <span><i class="fa-solid fa-retweet"></i> 518</span>
+                        <span><i class="fa-regular fa-comment"></i> 190</span>
+                      </div>
+                    </div>
+                    <div class="shot-post-box">
+                      <div class="shot-post-head">
+                        <div class="shot-avatar">أ</div>
+                        <span class="shot-author" data-i18n="shot1_author2">أحمد التقني</span>
+                      </div>
+                      <p class="shot-text" data-i18n="shot1_text2">المدونات الصغيرة على فيراستي تجمع الخبر والمناقشة في مكان واحد.</p>
+                    </div>
+                  </div>
+                  <div class="shot-fab"><i class="fa-solid fa-plus"></i></div>
+                  <div>
+                    <div class="shot-bottom-nav">
+                      <i class="fa-solid fa-house active-nav"></i>
+                      <i class="fa-solid fa-hashtag"></i>
+                      <i class="fa-regular fa-envelope"></i>
+                      <i class="fa-regular fa-user"></i>
+                    </div>
+                    <div class="shot-home-indicator"></div>
+                  </div>
+                </div>
+              </div>
+              <div class="zomia-shot-caption">
+                <h4 data-i18n="shot1_cap_title">الخط الزمني التفاعلي</h4>
+                <p data-i18n="shot1_cap_desc">تابع المنشورات القصيرة وتفاعل معها لحظياً</p>
+              </div>
+            </div>
+
+            <!-- Slide 2: Explore & Trends -->
+            <div class="zomia-shot-slide">
+              <div class="zomia-shot-phone">
+                <div class="zomia-shot-notch"></div>
+                <div class="zomia-shot-screen">
+                  <div>
+                    <div class="shot-statusbar">
+                      <span>9:41</span>
+                      <span class="shot-statusbar-icons">
+                        <i class="fa-solid fa-signal"></i>
+                        <i class="fa-solid fa-wifi"></i>
+                        <i class="fa-solid fa-battery-full"></i>
+                      </span>
+                    </div>
+                    <div class="shot-topbar">
+                      <div class="shot-topbar-brand">
+                        <img src="assets/virasty-logo.png" alt="فیراستي" />
+                        <span data-i18n="shot2_top">الترندات</span>
+                      </div>
+                      <div class="shot-topbar-actions">
+                        <i class="fa-solid fa-sliders"></i>
+                      </div>
+                    </div>
+                    <div class="shot-post-box">
+                      <div class="shot-post-head">
+                        <div class="shot-avatar"><i class="fa-solid fa-fire"></i></div>
+                        <span class="shot-author" data-i18n="shot2_head">الأكثر تداولاً اليوم</span>
+                      </div>
+                      <p class="shot-text" data-i18n="shot2_sub">تغطية مباشرة لأهم الوسوم والأحداث التقنية والاجتماعية.</p>
+                    </div>
+                    <div class="shot-tag-list">
+                      <div class="shot-tag-item">
+                        <span data-i18n="shot2_tag1">#أخبار_التقنية</span>
+                        <span>18.2K</span>
+                      </div>
+                      <div class="shot-tag-item">
+                        <span data-i18n="shot2_tag2">#فيراستي_الجديد</span>
+                        <span>12.7K</span>
+                      </div>
+                      <div class="shot-tag-item">
+                        <span data-i18n="shot2_tag3">#الرياضة_اليوم</span>
+                        <span>9.5K</span>
+                      </div>
+                      <div class="shot-tag-item">
+                        <span data-i18n="shot2_tag4">#ريادة_الأعمال</span>
+                        <span>6.1K</span>
+                      </div>
+                      <div class="shot-tag-item">
+                        <span data-i18n="shot2_tag5">#الذكاء_الاصطناعي</span>
+                        <span>4.8K</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div>
+                    <div class="shot-bottom-nav">
+                      <i class="fa-solid fa-house"></i>
+                      <i class="fa-solid fa-hashtag active-nav"></i>
+                      <i class="fa-regular fa-envelope"></i>
+                      <i class="fa-regular fa-user"></i>
+                    </div>
+                    <div class="shot-home-indicator"></div>
+                  </div>
+                </div>
+              </div>
+              <div class="zomia-shot-caption">
+                <h4 data-i18n="shot2_cap_title">الوسوم والرائج الآن</h4>
+                <p data-i18n="shot2_cap_desc">اكتشف أبرز المواضيع المتداولة والوسوم النشطة</p>
+              </div>
+            </div>
+
+            <!-- Slide 3: Profile -->
+            <div class="zomia-shot-slide">
+              <div class="zomia-shot-phone">
+                <div class="zomia-shot-notch"></div>
+                <div class="zomia-shot-screen">
+                  <div>
+                    <div class="shot-statusbar">
+                      <span>9:41</span>
+                      <span class="shot-statusbar-icons">
+                        <i class="fa-solid fa-signal"></i>
+                        <i class="fa-solid fa-wifi"></i>
+                        <i class="fa-solid fa-battery-full"></i>
+                      </span>
+                    </div>
+                    <div class="shot-topbar">
+                      <div class="shot-topbar-brand">
+                        <img src="assets/virasty-logo.png" alt="فیراستي" />
+                        <span data-i18n="shot3_top">الملف الشخصي</span>
+                      </div>
+                      <div class="shot-topbar-actions">
+                        <i class="fa-solid fa-gear"></i>
+                      </div>
+                    </div>
+                    <div class="shot-profile-hero">
+                      <img src="assets/virasty-logo.png" alt="فيراستي" />
+                      <h5 data-i18n="shot3_name">حساب فيراستي</h5>
+                      <p data-i18n="shot3_meta">@virasty_official · متابعون 125K</p>
+                    </div>
+                    <div class="shot-post-box">
+                      <p class="shot-text" data-i18n="shot3_bio">منصة التواصل المباشر بين الأفراد وصناع المحتوى والعلامات التجارية.</p>
+                      <div class="shot-stats">
+                        <span><i class="fa-solid fa-pen-nib"></i> <span data-i18n="shot3_posts">1.2K منشور</span></span>
+                        <span><i class="fa-solid fa-users"></i> <span data-i18n="shot3_followers">125K متابع</span></span>
+                      </div>
+                    </div>
+                    <div class="shot-post-box">
+                      <div class="shot-post-head">
+                        <div class="shot-avatar">ف</div>
+                        <span class="shot-author" data-i18n="shot3_pinned">منشور مثبت</span>
+                        <i class="fa-solid fa-thumbtack shot-verified"></i>
+                      </div>
+                      <p class="shot-text" data-i18n="shot3_pinned_text">تابعوا آخر التحديثات عبر النسخة الرسمية.</p>
+                    </div>
+                  </div>
+                  <div>
+                    <div class="shot-bottom-nav">
+                      <i class="fa-solid fa-house"></i>
+                      <i class="fa-solid fa-hashtag"></i>
+                      <i class="fa-regular fa-envelope"></i>
+                      <i class="fa-solid fa-user active-nav"></i>
+                    </div>
+                    <div class="shot-home-indicator"></div>
+                  </div>
+                </div>
+              </div>
+              <div class="zomia-shot-caption">
+                <h4 data-i18n="shot3_cap_title">صفحة الملف الشخصي</h4>
+                <p data-i18n="shot3_cap_desc">تنظيم أنيق للمنشورات والمتابعين والهوية الموثقة</p>
+              </div>
+            </div>
+
+            <!-- Slide 4: Direct Messages -->
+            <div class="zomia-shot-slide">
+              <div class="zomia-shot-phone">
+                <div class="zomia-shot-notch"></div>
+                <div class="zomia-shot-screen">
+                  <div>
+                    <div class="shot-statusbar">
+                      <span>9:41</span>
+                      <span class="shot-statusbar-icons">
+                        <i class="fa-solid fa-signal"></i>
+                        <i class="fa-solid fa-wifi"></i>
+                        <i class="fa-solid fa-battery-full"></i>
+                      </span>
+                    </div>
+                    <div class="shot-topbar">
+                      <div class="shot-topbar-brand">
+                        <img src="assets/virasty-logo.png" alt="فیراستي" />
+                        <span data-i18n="shot4_top">الرسائل</span>
+                      </div>
+                      <div class="shot-topbar-actions">
+                        <i class="fa-regular fa-pen-to-square"></i>
+                      </div>
+                    </div>
+                    <div style="display:flex; flex-direction:column;">
+                      <div class="shot-chat-bubble incoming" data-i18n="shot4_m1">مرحباً! هل جربت التحديث الجديد لتطبيق فيراستي؟</div>
+                      <div class="shot-chat-bubble outgoing" data-i18n="shot4_m2">نعم، السرعة والتصميم رائعان جداً!</div>
+                      <div class="shot-chat-bubble incoming" data-i18n="shot4_m3">ممتاز، سأشاركك رابط المقال الآن.</div>
+                      <div class="shot-chat-bubble outgoing" data-i18n="shot4_m4">في الانتظار، شكراً لك.</div>
+                    </div>
+                    <div class="shot-post-box" style="margin-top:10px;">
+                      <div class="shot-post-head">
+                        <div class="shot-avatar">م</div>
+                        <span class="shot-author" data-i18n="shot4_team">فريق التحرير</span>
+                      </div>
+                      <p class="shot-text" data-i18n="shot4_team_msg">أهلاً! البث المباشر يبدأ خلال 15 دقيقة.</p>
+                    </div>
+                  </div>
+                  <div>
+                    <div class="shot-bottom-nav">
+                      <i class="fa-solid fa-house"></i>
+                      <i class="fa-solid fa-hashtag"></i>
+                      <i class="fa-solid fa-envelope active-nav"></i>
+                      <i class="fa-regular fa-user"></i>
+                    </div>
+                    <div class="shot-home-indicator"></div>
+                  </div>
+                </div>
+              </div>
+              <div class="zomia-shot-caption">
+                <h4 data-i18n="shot4_cap_title">الرسائل المباشرة</h4>
+                <p data-i18n="shot4_cap_desc">تواصل خاص وسريع مع الأصدقاء وصناع المحتوى</p>
+              </div>
+            </div>
+
+            <!-- Slide 5: Notifications -->
+            <div class="zomia-shot-slide">
+              <div class="zomia-shot-phone">
+                <div class="zomia-shot-notch"></div>
+                <div class="zomia-shot-screen">
+                  <div>
+                    <div class="shot-statusbar">
+                      <span>9:41</span>
+                      <span class="shot-statusbar-icons">
+                        <i class="fa-solid fa-signal"></i>
+                        <i class="fa-solid fa-wifi"></i>
+                        <i class="fa-solid fa-battery-full"></i>
+                      </span>
+                    </div>
+                    <div class="shot-topbar">
+                      <div class="shot-topbar-brand">
+                        <img src="assets/virasty-logo.png" alt="فیراستي" />
+                        <span data-i18n="shot5_top">الإشعارات</span>
+                      </div>
+                      <div class="shot-topbar-actions">
+                        <i class="fa-solid fa-check-double"></i>
+                      </div>
+                    </div>
+                    <div class="shot-post-box">
+                      <div class="shot-post-head">
+                        <div class="shot-avatar"><i class="fa-solid fa-heart"></i></div>
+                        <span class="shot-author" data-i18n="shot5_n1_t">إعجابات جديدة</span>
+                      </div>
+                      <p class="shot-text" data-i18n="shot5_n1_d">أعجب 45 شخصاً بمنشورك الأخير.</p>
+                    </div>
+                    <div class="shot-post-box">
+                      <div class="shot-post-head">
+                        <div class="shot-avatar"><i class="fa-solid fa-user-plus"></i></div>
+                        <span class="shot-author" data-i18n="shot5_n2_t">متابعون جدد</span>
+                      </div>
+                      <p class="shot-text" data-i18n="shot5_n2_d">بدأ 12 حساباً جديداً بمتابعتك اليوم.</p>
+                    </div>
+                    <div class="shot-post-box">
+                      <div class="shot-post-head">
+                        <div class="shot-avatar"><i class="fa-solid fa-retweet"></i></div>
+                        <span class="shot-author" data-i18n="shot5_n3_t">إعادة نشر</span>
+                      </div>
+                      <p class="shot-text" data-i18n="shot5_n3_d">أعاد فريق التقنية نشر تدوينتك الأخيرة.</p>
+                    </div>
+                  </div>
+                  <div>
+                    <div class="shot-bottom-nav">
+                      <i class="fa-solid fa-bell active-nav"></i>
+                      <i class="fa-solid fa-hashtag"></i>
+                      <i class="fa-regular fa-envelope"></i>
+                      <i class="fa-regular fa-user"></i>
+                    </div>
+                    <div class="shot-home-indicator"></div>
+                  </div>
+                </div>
+              </div>
+              <div class="zomia-shot-caption">
+                <h4 data-i18n="shot5_cap_title">التنبيهات الفورية</h4>
+                <p data-i18n="shot5_cap_desc">إشعارات ذكية للتفاعلات والردود والمتابعات</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="zomia-slider-controls">
+          <button type="button" class="zomia-slider-btn prev" aria-label="السابق">
+            <i class="fa-solid fa-chevron-right"></i>
+          </button>
+          <div class="zomia-slider-dots" aria-label="مؤشرات السلايدر"></div>
+          <button type="button" class="zomia-slider-btn next" aria-label="التالي">
+            <i class="fa-solid fa-chevron-left"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 3: Footer -->
+  <footer class="zomia-footer">
+    <div class="container">
+      <div class="zomia-footer-inner">
+        <a href="https://virasty.com" target="_blank" rel="noopener noreferrer" class="zomia-footer-brand">
+          <span class="zomia-brand-icon" aria-hidden="true">
+            <img src="assets/virasty-logo.png" alt="" />
+          </span>
+          <span data-i18n="brand_name">الفيراستي</span>
+        </a>
+
+        <div class="zomia-lang-switcher" aria-label="تغيير اللغة">
+          <button type="button" class="zomia-lang-pill" data-lang="fa">فارسی</button>
+          <button type="button" class="zomia-lang-pill" data-lang="en">English</button>
+          <button type="button" class="zomia-lang-pill active" data-lang="ar">عربي</button>
+        </div>
+      </div>
+
+      <div class="zomia-footer-bottom">
+        <span data-i18n="footer_copy">© 2026 الفيراستي — جميع الحقوق محفوظة</span>
+        <div class="zomia-footer-links">
+          <a href="index.html#download" data-i18n="nav_android">أندرويد</a>
+          <a href="ios.html#download" data-i18n="nav_ios">iOS</a>
+          <a href="web.html#download" data-i18n="nav_web">الويب وسطح المكتب</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

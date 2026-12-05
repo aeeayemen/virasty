@@ -4,8 +4,8 @@
   "description": "Virasty Arabic App Showcase with Node.js, Express, MySQL, JWT & Admin Dashboard",
   "main": "server/server.js",
   "scripts": {
-    "start": "node server/server.js",
-    "dev": "node --watch server/server.js",
+    "start": "node init && node server/server.js",
+    "dev": "node init && node --watch server/server.js",
     "seed": "node server/seed.js"
   },
   "dependencies": {
